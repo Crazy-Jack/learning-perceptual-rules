@@ -1,0 +1,59 @@
+# Basic configuration
+base_url = "https://crazy-jack.github.io/learning-perceptual-rules"
+title = "Learning a Visual Grammar from Natural Images"
+description = "A CSD blog review draft by Tianqin Li on visual completion and Gestalt rules learned by masked autoencoders."
+default_language = "en"
+
+# Configuration related to overall look and feel of website
+theme = "even"
+taxonomies = [
+    {name = "tags", feed = true, paginate_by = 50},
+    {name = "areas", feed = true, paginate_by = 50},
+]
+
+# Whether to automatically compile all Sass files in the sass directory
+compile_sass = true
+
+# Whether to build a search index to be used later on by a JavaScript library
+build_search_index = true
+
+# Generate an Atom 1.0 feed
+generate_feeds = true
+
+feed_filenames = ["rss.xml"]
+
+[markdown]
+extra_syntaxes = ["syntaxes"]
+# in case zola gets updated
+extra_syntaxes_and_themes = ["syntaxes"]
+# Enable syntax highlighting
+highlight_code = true
+highlight_theme = "zenburn"
+
+# Set up sane defaults for external links to open in new tab
+external_links_target_blank = true
+
+# Enable smart punctuation for nicer output
+smart_punctuation = true
+
+[extra]
+# Enable writing LaTeX
+katex_enable = false
+katex_auto_render = false
+
+# Setup things for the "Even" theme we use
+csd_logo = "csd.svg"
+blog_header = "blog-header.jpeg"    # displayed on CSD hall screens when there are no graphics in the post
+even_title = "CSD Blog Draft"
+even_menu = [
+    {url = "$BASE_URL/", name = "Home"},
+    {url = "$BASE_URL/areas", name = "Areas"},
+    {url = "$BASE_URL/tags", name = "Tags"},
+    {url = "$BASE_URL/rss.xml", name = "RSS"},
+    {url = "https://csd.cmu.edu", name = "CSD"},
+]
+
+# TODO: Scrape all faculty URLs and add them here
+committee_urls = [
+  {name = "Venkatesan Guruswami", url = "https://www.cs.cmu.edu/~venkatg/"},
+]
